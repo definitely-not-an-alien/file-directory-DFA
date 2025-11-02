@@ -7,4 +7,8 @@ File directories can be seen as a programming language:
   - Single character folder name: matching
     - Program enters the folder if the current character in the input file matches the folder name
   - `-[name]`: function
-    - Used for aliases and redirects to a node, program enters the folder if it encounters it
+    - Used for aliases and redirects to a node, program enters the folder if it encounters it after all other matchings have failed in the directory
+- Program terminates after all characters in the initial folder have been matched or no further actions can be taken (whichever comes first)
+
+# Usage
+(work in progress)
